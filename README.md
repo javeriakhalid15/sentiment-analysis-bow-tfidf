@@ -14,50 +14,50 @@ Document Frequency) using Logistic Regression on the NLTK Movie Reviews corpus.
 
 ## Project Structure
 
-sentiment_analysis_project/
-├── data/
-├── src/
-│   ├── preprocessing.py       # NLP preprocessing pipeline
-│   ├── feature_extraction.py  # BoW and TF-IDF vectorizers
-│   ├── train_bow.py           # Train BoW Logistic Regression model
-│   ├── train_tfidf.py         # Train TF-IDF Logistic Regression model
-│   ├── evaluation.py          # Metrics and comparison table
-│   └── utils.py               # Helper functions
-├── notebooks/
-│   └── sentiment_analysis.ipynb
-├── results/
-│   ├── class_distribution.png
-│   ├── confusion_matrices.png
-│   ├── metrics_comparison.png
-│   └── feature_importance.png
-├── requirements.txt
-└── .gitignore
+    sentiment_analysis_project/
+    ├── data/
+    ├── src/
+    │   ├── preprocessing.py       
+    │   ├── feature_extraction.py  
+    │   ├── train_bow.py           
+    │   ├── train_tfidf.py         
+    │   ├── evaluation.py          
+    │   └── utils.py               
+    ├── notebooks/
+    │   └── sentiment_analysis.ipynb
+    ├── results/
+    │   ├── class_distribution.png
+    │   ├── confusion_matrices.png
+    │   ├── metrics_comparison.png
+    │   └── feature_importance.png
+    ├── requirements.txt
+    └── .gitignore
 
 ## Installation
 
-### 1. Clone the repository
+**1. Clone the repository**
 ```bash
 git clone https://github.com/javeriakhalid15/sentiment-analysis-bow-tfidf.git
 cd sentiment-analysis-bow-tfidf
 ```
 
-### 2. Create virtual environment
+**2. Create virtual environment**
 ```bash
 python -m venv venv
 venv\Scripts\activate
 ```
 
-### 3. Install dependencies
+**3. Install dependencies**
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Download NLTK data
+**4. Download NLTK data**
 ```bash
-python -c "import nltk; nltk.download('movie_reviews'); nltk.download('stopwords'); nltk.download('wordnet'); nltk.download('punkt'); nltk.download('punkt_tab')"
+python -c "import nltk; nltk.download('movie_reviews'); nltk.download('stopwords'); nltk.download('wordnet'); nltk.download('punkt')"
 ```
 
-### 5. Run the notebook
+**5. Run the notebook**
 ```bash
 cd notebooks
 jupyter notebook
