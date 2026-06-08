@@ -86,16 +86,16 @@ and upweighting rare discriminative ones.
 ## Screenshots
 
 ### Class Distribution
-![Class Distribution](results/class_distribution.png)
+![Class Distribution](sentiment_analysis_project/results/class_distribution.png)
 
 ### Confusion Matrices
-![Confusion Matrices](results/confusion_matrices.png)
+![Confusion Matrices](sentiment_analysis_project/results/confusion_matrices.png)
 
 ### Performance Comparison
-![Metrics Comparison](results/metrics_comparison.png)
+![Metrics Comparison](sentiment_analysis_project/results/metrics_comparison.png)
 
 ### Feature Importance
-![Feature Importance](results/feature_importance.png)
+![Feature Importance](sentiment_analysis_project/results/feature_importance.png)
 
 ## Technologies Used
 - Python 3.10
@@ -109,8 +109,8 @@ and upweighting rare discriminative ones.
 
 ## Author
 **Javeria Khalid**
-Riphah University — Department of Computer Science
-4th Semester — Programming for AI
+Riphah University  Bachelor of Science in Artificial Intelligence 
+4th Semester - Programming for AI
 
 ## GitHub Repository
 https://github.com/javeriakhalid15/sentiment-analysis-bow-tfidf
